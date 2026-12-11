@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Golu, I’m sorry</title>
+<meta name="claude:search" content="A personal apology page from Rishu to Golu. It has a sorry message, a note about being away for 10 days, a promise to be better, and things that make her special. Soft pink, girly look with lily flowers and a button that reveals a final note.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,500&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffe6ee;--card:#fffafc;--ink:#5a2038;--soft:#a05a76;--accent:#e0457b;--accent2:#ffc2d6;--petal:#fff0f5;--gold:#f5b35e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1220;--card:#3a1a2c;--ink:#ffe6f0;--soft:#e3a9c2;--accent:#ff7fae;--accent2:#5e2744;--petal:#ffe3ee}}
+:root[data-theme="dark"]{--bg:#2a1220;--card:#3a1a2c;--ink:#ffe6f0;--soft:#e3a9c2;--accent:#ff7fae;--accent2:#5e2744;--petal:#ffe3ee}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:linear-gradient(160deg,var(--bg),var(--accent2) 140%) fixed;color:var(--ink);font-family:'Nunito',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hearts span{position:absolute;bottom:-40px;color:var(--accent);opacity:.35;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:48px 22px 64px}
+h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2}
+h1{font-family:'Dancing Script','Playfair Display',cursive;font-weight:700;font-size:clamp(3rem,14vw,4.6rem);margin:20px 0 12px;text-align:center}
+h1 em{color:var(--accent)}
+.sub{text-align:center;color:var(--soft);font-size:1.1rem;margin:0 0 40px}
+.card{background:var(--card);border:2px solid var(--accent2);border-radius:32px;padding:26px 24px;margin:0 0 20px;box-shadow:0 8px 30px color-mix(in srgb,var(--accent) 14%,transparent)}
+h2{font-size:1.5rem;margin:0 0 10px;color:var(--accent)}
+p{margin:0 0 12px;font-size:1.05rem}
+ul{padding:0;margin:0;list-style:none}
+li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed var(--accent2)}
+li:last-child{border:0}
+li::before{content:"♥";position:absolute;left:4px;color:var(--accent)}
+.lily{display:block;margin:0 auto;width:110px;height:110px}
+.row{display:flex;justify-content:center;gap:10px;margin-bottom:14px}
+.row .lily{margin:0;width:56px;height:56px}
+.promise{border-left:5px solid var(--accent)}
+button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:14px 30px;font-size:1.05rem;cursor:pointer;display:block;margin:30px auto 0}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button:active{transform:scale(.96)}
+#final{display:none;text-align:center}
+#final.show{display:block;animation:pop .6s ease}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.sign{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.4rem;color:var(--accent);text-align:right;margin-top:18px}
+@media (prefers-reduced-motion:reduce){#final.show{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lily" viewBox="-50 -50 100 100"><g fill="var(--petal)" stroke="var(--accent)" stroke-width="1.3"><path d="M0 0C-11-16-9-36 0-47 9-36 11-16 0 0Z"/><path d="M0 0C-11-16-9-36 0-47 9-36 11-16 0 0Z" transform="rotate(60)"/><path d="M0 0C-11-16-9-36 0-47 9-36 11-16 0 0Z" transform="rotate(120)"/><path d="M0 0C-11-16-9-36 0-47 9-36 11-16 0 0Z" transform="rotate(180)"/><path d="M0 0C-11-16-9-36 0-47 9-36 11-16 0 0Z" transform="rotate(240)"/><path d="M0 0C-11-16-9-36 0-47 9-36 11-16 0 0Z" transform="rotate(300)"/></g><g stroke="var(--accent)" stroke-width="1" fill="none" opacity=".55"><path d="M0 0L0-34"/><path d="M0 0L29-17" /><path d="M0 0L-29-17"/><path d="M0 0L0 34"/><path d="M0 0L29 17"/><path d="M0 0L-29 17"/></g><g stroke="var(--gold)" stroke-width="1.5"><path d="M0 0L-9-18M0 0L9-18M0 0L0 20M0 0L-14 12M0 0L14 12"/></g><g fill="var(--gold)"><circle cx="-9" cy="-18" r="2.4"/><circle cx="9" cy="-18" r="2.4"/><circle cx="0" cy="20" r="2.4"/><circle cx="-14" cy="12" r="2.4"/><circle cx="14" cy="12" r="2.4"/></g></symbol></svg>
+<main>
+  <svg class="lily" aria-hidden="true"><use href="#lily"/></svg>
+  <h1>Golu, <em>I’m sorry</em></h1>
+  <p class="sub">From Rishu, with all my heart.</p>
+
+  <section class="card">
+    <h2>I know I hurt you</h2>
+    <p>You’re upset, and you have every right to be. I never want to be the reason your smile goes away.</p>
+    <p>I’m not here with excuses. I’m here to say sorry, properly and honestly.</p>
+  </section>
+
+  <section class="card">
+    <h2>I’m a little hurt too</h2>
+    <p>You’re going away, and 10 days without you is going to be really hard. I don’t want you to leave while you’re upset with me.</p>
+    <p>So I want to make it right, before you go.</p>
+  </section>
+
+  <section class="card promise">
+    <h2>I’m trying to be better for you</h2>
+    <p>No one is perfect in one go, Golu. Not me, not anyone. But I’m learning, and I’m trying every single day to become a better person for you.</p>
+    <p>Please give me a chance to show it, not just say it.</p>
+  </section>
+
+  <section class="card">
+    <h2>Why you’re so special</h2>
+    <ul>
+      <li>You care deeply, even when you’re angry with me.</li>
+      <li>You make my ordinary days feel like something special.</li>
+      <li>You push me to be better, and I’m grateful for that.</li>
+      <li>There’s only one Golu, and she’s the one I want.</li>
+    </ul>
+  </section>
+
+  <button id="btn" type="button">One last thing, Golu</button>
+
+  <section class="card" id="final">
+    <h2>Will you forgive me?</h2>
+    <p>Take all the time you need. I’ll be right here, listening and trying harder.</p>
+    <p>You mean the world to me.</p>
+    <div class="row" aria-hidden="true"><svg class="lily"><use href="#lily"/></svg><svg class="lily"><use href="#lily"/></svg><svg class="lily"><use href="#lily"/></svg></div>
+    <div class="sign">Your Rishu ♥</div>
+  </section>
+</main>
+<script>
+(function(){
+  var btn=document.getElementById('btn'),fin=document.getElementById('final');
+  btn.addEventListener('click',function(){
+    fin.classList.add('show');
+    btn.style.display='none';
+    fin.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
